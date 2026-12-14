@@ -105,7 +105,7 @@ Tested environment: Ubuntu 22.04 (WSL 2), g++ 11.4.0, glibc 2.35.
 
 ```bash
 # Clone the repository
-git clone https://github.com/josuetorres27/distributed-ascii-art-system.git
+git clone https://github.com/josuetorressibaja/distributed-ascii-art-system.git
 cd distributed-ascii-art-system
 
 # Compile binaries (exec/Server and exec/Client)
@@ -235,4 +235,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-Created by **Josue Torres Sibaja** · [Portfolio](https://josuetorressibaja.com/) · [LinkedIn](https://www.linkedin.com/in/josue-torres-sibaja/) · [Email](mailto:dev.josue.torres@gmail.com)
+Created by **Josue Torres Sibaja** · [Portfolio](https://josuetorressibaja.com/) · [LinkedIn](https://www.linkedin.com/in/josuetorressibaja/) · [Email](mailto:dev.josue.torres@gmail.com)
